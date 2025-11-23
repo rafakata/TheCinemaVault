@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "titulo": "Superman",
+    "imagen": "https://storage.googleapis.com/pod_public/800webp/275630.webp",
+    "descripcion": "El origen del superhéroe más icónico, luchando por la justicia en Metrópolis.",
+    "categorias": ["Acción", "Aventura", "Cómic"]
+  },
+  {
+    "id": 2,
+    "titulo": "Los 4 Fantásticos",
+    "imagen": "https://pics.filmaffinity.com/Los_4_Fantaasticos_Primeros_pasos-284761648-large.jpg",
+    "descripcion": "Cuatro astronautas obtienen superpoderes tras un accidente espacial y deben salvar el mundo.",
+    "categorias": ["Acción", "Ciencia Ficción", "Familia"]
+  },
+  {
+    "id": 3,
+    "titulo": "Expediente Warren",
+    "imagen": "https://tumbaabierta.com/wp-content/uploads/2013/04/tumbaabierta_the_CONJURING_cartel_internacional.jpg",
+    "descripcion": "Una pareja de investigadores paranormales enfrenta el caso más aterrador de sus vidas.",
+    "categorias": ["Terror", "Suspense", "Drama"]
+  },
+  {
+    "id": 4,
+    "titulo": "Guardianes de la Noche",
+    "imagen": "https://www.yourdecoration.es/cdn/shop/files/abystyle-gbydco292-demon-slayer-entertainment-district-poster-61x91-5cm.jpg?v=1758096912",
+    "descripcion": "Un joven lucha contra demonios para salvar a su hermana y proteger la humanidad.",
+    "categorias": ["Animación", "Acción", "Fantasía"]
+  },
+  {
+    "id": 5,
+    "titulo": "Jurassic Park",
+    "imagen": "https://m.media-amazon.com/images/I/71Bjk6uAcwL.jpg",
+    "descripcion": "Un parque temático con dinosaurios clonados se convierte en una pesadilla para sus visitantes.",
+    "categorias": ["Aventura", "Ciencia Ficción", "Acción"]
+  },
+  {
+    "id": 6,
+    "titulo": "El Señor de los Anillos: La Comunidad del Anillo",
+    "imagen": "https://es.web.img3.acsta.net/medias/nmedia/18/89/67/45/20061512.jpg",
+    "descripcion": "Un grupo de héroes inicia una épica travesía para destruir el Anillo Único.",
+    "categorias": ["Fantasía", "Aventura", "Acción"]
+  },
+  {
+    "id": 7,
+    "titulo": "Matrix",
+    "imagen": "https://i.ebayimg.com/00/s/MTU5OVgxMDM4/z/D8YAAOSwolhkgAoX/$_57.JPG?set_id=880000500F",
+    "descripcion": "Un hacker descubre la verdad sobre su realidad y lidera la rebelión contra las máquinas.",
+    "categorias": ["Ciencia Ficción", "Acción", "Thriller"]
+  },
+  {
+    "id": 8,
+    "titulo": "Toy Story",
+    "imagen": "https://m.media-amazon.com/images/I/A1b-xbMmYdL.jpg",
+    "descripcion": "Los juguetes de Andy cobran vida y viven grandes aventuras cuando nadie los ve.",
+    "categorias": ["Animación", "Comedia", "Familia"]
+  },
+  {
+    "id": 9,
+    "titulo": "Titanic",
+    "imagen": "https://storage.googleapis.com/pod_public/1300/266355.jpg",
+    "descripcion": "Una historia de amor y tragedia a bordo del famoso barco hundido.",
+    "categorias": ["Drama", "Romance", "Histórica"]
+  },
+  {
+    "id": 10,
+    "titulo": "Star Wars: Una Nueva Esperanza",
+    "imagen": "https://m.media-amazon.com/images/I/71OnL9mzN4L._AC_UF894,1000_QL80_.jpg",
+    "descripcion": "Luke Skywalker se une a la rebelión para derrotar al Imperio Galáctico.",
+    "categorias": ["Ciencia Ficción", "Aventura", "Acción"]
+  }
+]

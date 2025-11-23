@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>THE CINEMA VAULT</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <%- include("partials/main-menu") %>
+    <main class="area-principal">
+      <h1 class="titulo-principal">¡Bienvenido a la comunidad más grande de amantes del cine!</h1>
+      <p class="eslogan-principal">
+        <span>Estas son las últimas películas añadidas por nuestros usuarios</span>
+      </p>
+      <section class="area-tarjetas">
+        <% peliculas.slice(0, 5).forEach(pelicula => { %>
+          <div class="tarjeta-pelicula">
+            <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+          </div>
+        <% }) %>
+      </section>
+      <section class="area-tarjetas">
+        <% peliculas.slice(5, 10).forEach(pelicula => { %>
+          <div class="tarjeta-pelicula">
+            <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+          </div>
+        <% }) %>
+      </section>
+    </main>
+    <%- include("partials/footer") %>
+  </body>
+</html>

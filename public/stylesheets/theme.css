@@ -1,0 +1,24 @@
+:root {
+  /* Colores */
+  --color-primario: #7ED957;      /* Verde */
+  --color-secundario: #000000;    /* Negro */
+  --color-fondo: #FFFAFA;         /* Blanco */
+  --color-texto-claro: #FFFAFA;   /* Blanco para texto sobre fondos oscuros */
+  --color-texto-oscuro: #000000;  /* Negro para texto principal y bordes */
+
+  /* Tipografías */
+  --fuente-logo: 'Bakbak One', cursive;
+  --fuente-navegacion: 'Bakbak One', cursive;
+  --fuente-titulo: 'Bakbak One', cursive;
+  --fuente-subtitulo: 'Bakbak One', cursive;
+  --fuente-detalles: 'Baloo Bhai 2', cursive;
+  --fuente-descripcion: 'Baloo Bhai 2', cursive;
+
+  /* Tamaños de fuente */
+  --tam-logo: 24px;
+  --tam-navegacion: 18px;
+  --tam-titulo: 40px;
+  --tam-subtitulo: 24px;
+  --tam-detalles: 24px;
+  --tam-descripcion: 18px;
+}

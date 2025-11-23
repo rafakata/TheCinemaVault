@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Bakbak+One&family=Baloo+Bhai+2&display=swap');
+@import url('theme.css');
+
+body {
+  background: var(--color-primario);
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid-login {
+  display: grid;
+  grid-template-areas:
+    "titulo-login"
+    "formulario-login";
+  grid-template-rows: 60px 1fr;
+  justify-items: center;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -40%);
+}
+
+.area-logo-login {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 90px;   
+  margin-bottom: 24px;
+}
+
+.logo-icono-login {
+  width: 80px;
+  height: 80px;
+}
+
+.logo-texto-login {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-logo);
+  color: var(--color-secundario);
+  font-weight: bold;
+  letter-spacing: 1px;
+  line-height: 1;
+  text-align: center;
+}
+
+.logo-linea-login {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.area-titulo-login {
+  grid-area: titulo-login;
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-subtitulo);
+  color: var(--color-secundario);
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.area-formulario-login {
+  grid-area: formulario-login;
+  background: var(--color-secundario);
+  border-radius: 18px;
+  padding: 48px 48px 32px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 440px;
+  max-width: 520px;
+  gap: 32px;
+}
+
+.grupo-login {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  gap: 32px;
+  margin-bottom: 0;
+}
+
+.label-login {
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-subtitulo);
+  color: var(--color-texto-claro);
+  font-weight: bold;
+  min-width: 140px;
+  text-align: right;
+}
+
+.input-login {
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-descripcion);
+  background: var(--color-fondo);
+  color: var(--color-secundario);
+  border: none;
+  border-radius: 16px;
+  padding: 10px 24px;
+  margin: 0;
+  width: 260px;
+  box-sizing: border-box;
+}
+
+.botones-login {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-acceder {
+  background: var(--color-primario);
+  color: var(--color-secundario);
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-navegacion);
+  border: 2px solid transparent;
+  border-radius: 16px;
+  padding: 12px 32px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+  box-sizing: border-box;
+}
+
+.btn-acceder:hover {
+  background: var(--color-secundario);
+  color: var(--color-primario);
+  border: 2px solid var(--color-primario);
+}
+
+.btn-registrarse {
+  background: var(--color-fondo);
+  color: var(--color-secundario);
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-navegacion);
+  border: 2px solid transparent;
+  border-radius: 16px;
+  padding: 12px 32px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+.btn-registrarse:hover {
+  background: var(--color-secundario);
+  color: var(--color-primario);
+  border: 2px solid var(--color-primario);
+}
+
+.link-olvido {
+  font-family: 'Bakbak One', cursive;
+  font-size: var(--tam-navegacion);
+  color: var(--color-primario);
+  text-align: center;
+  text-decoration: underline;
+  font-weight: bold;
+  margin-top: 16px;
+  width: 100%;
+  display: block;
+}

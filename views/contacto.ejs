@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | THE CINEMA VAULT</title>
+    <link rel="stylesheet" href="/stylesheets/contacto.css" />
+</head>
+<body>
+    <%- include("partials/main-menu") %>
+    <main>
+        <div class="grid-contacto">
+            <h1 class="titulo-contacto">¿Tienes algún tipo de duda? Contáctanos</h1>
+            <form class="formulario-contacto" method="POST" action="/contacto">
+                <label for="nombre" class="label-contacto">Nombre</label>
+                <input type="text" id="nombre" name="nombre" class="input-contacto" placeholder="Escriba aquí su nombre" required />
+
+                <label for="apellidos" class="label-contacto">Apellidos</label>
+                <input type="text" id="apellidos" name="apellidos" class="input-contacto" placeholder="Escriba aquí sus apellidos" required />
+
+                <label for="email" class="label-contacto">Email</label>
+                <input type="email" id="email" name="email" class="input-contacto" placeholder="Escriba aquí su email" required />
+
+                <label for="mensaje" class="label-contacto">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" class="input-contacto textarea-contacto" placeholder="Escriba aquí su mensaje" required></textarea>
+
+                <button type="submit" class="btn-contacto">Enviar</button>
+            </form>
+        </div>
+    </main>
+    <%- include("partials/footer") %>
+</body>
+</html>
