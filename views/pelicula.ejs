@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title><%= pelicula.titulo %> | THE CINEMA VAULT</title>
+    <link rel="stylesheet" href="/stylesheets/pelicula.css" />
+  </head>
+  <body>
+    <%- include("partials/main-menu") %>
+    <main class="detalle-pelicula">
+      <section class="tarjeta-pelicula">
+        <div class="tarjeta-pelicula__poster">
+          <img src="<%= pelicula.imagen %>" alt="Póster de <%= pelicula.titulo %>">
+        </div>
+        <div class="tarjeta-pelicula__info">
+          <h1 class="pelicula-titulo"><%= pelicula.titulo %></h1>
+          <p class="pelicula-campo">
+            <span class="pelicula-label">Género:</span>
+            <span class="pelicula-valor"><%= pelicula.categorias ? pelicula.categorias.join(", ") : "" %></span>
+          </p>
+          <p class="pelicula-campo">
+            <span class="pelicula-label">Descripción:</span>
+            <span class="pelicula-valor"><%= pelicula.descripcion %></span>
+          </p>
+          <p class="pelicula-campo">
+            <span class="pelicula-label">Director:</span>
+            <span class="pelicula-valor"><%= pelicula.director %></span>
+          </p>
+          <% if (copia) { %>
+            <p class="pelicula-campo">
+              <span class="pelicula-label">Estado:</span>
+              <span class="pelicula-valor"><%= copia.status %></span>
+            </p>
+            <p class="pelicula-campo">
+              <span class="pelicula-label">Soporte:</span>
+              <span class="pelicula-valor"><%= copia.format %></span>
+            </p>
+               <% if (propietario) { %>
+            <div class="pelicula-usuario ficha">
+              <img src="<%= propietario.profile_picture %>" alt="Foto de perfil" class="pelicula-usuario__foto">
+              <span class="pelicula-usuario__nombre">@<%= propietario.username %></span>
+            </div>
+          <% } %>
+          <% } %>
+        </div>
+      </section>
+    </main>
+    <%- include("partials/footer") %>
+  </body>
+</html>

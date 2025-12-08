@@ -20,7 +20,44 @@
       <img src="/images/recursos/search-svgrepo-com.svg" alt="Buscar" class="buscador-icono" width="24" height="24" />
     </div>
     <a href="/login">
-      <img src="/images/recursos/user-svgrepo-com.svg" alt="Usuario" class="icono-usuario" width="32" height="32" style="cursor:pointer;" />
+          <% if (typeof user !== 'undefined' && user && user.profile_picture) { %>
+            <div class="usuario-menu-contenedor" style="position: relative; display: inline-block;">
+              <img src="<%= user.profile_picture %>" alt="Usuario" class="icono-usuario" width="32" height="32" style="cursor:pointer;" id="usuarioMenuBtn" />
+              <div id="usuarioMenu" class="usuario-menu-desplegable" style="display:none; position:absolute; right:0; top:40px; background: var(--color-secundario); border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); min-width: 160px; z-index:100;">
+                <button id="cerrarSesionBtn" style="width:100%; background: none; border: none; color: var(--color-primario); font-family: 'Bakbak One', cursive; font-size: 18px; padding: 12px 0; cursor:pointer;">Cerrar sesión</button>
+              </div>
+            </div>
+          <% } else { %>
+            <img src="/images/recursos/user-svgrepo-com.svg" alt="Usuario" class="icono-usuario" width="32" height="32" style="cursor:pointer;" />
+          <% } %>
     </a>
   </form>
 </header>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var btn = document.getElementById('usuarioMenuBtn');
+  var menu = document.getElementById('usuarioMenu');
+  if (btn && menu) {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+    });
+    document.addEventListener('click', function(e) {
+      if (!btn.contains(e.target) && !menu.contains(e.target)) {
+        menu.style.display = 'none';
+      }
+    });
+    var cerrarBtn = document.getElementById('cerrarSesionBtn');
+    if (cerrarBtn) {
+      cerrarBtn.addEventListener('click', async function() {
+        try {
+          await fetch('/logout', { method: 'POST' });
+          window.location.href = '/';
+        } catch (err) {
+          window.location.href = '/';
+        }
+      });
+    }
+  }
+});
+</script>

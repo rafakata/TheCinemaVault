@@ -1,0 +1,151 @@
+@import url('theme.css');
+@import url('style.css');
+
+/* Contenedor principal de la página de detalle */
+.detalle-pelicula {
+  background-color: var(--color-secundario);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* Tarjeta verde grande */
+.tarjeta-pelicula {
+  background-color: var(--color-primario);
+  border-radius: 30px;
+  max-width: 1400px;
+  width: 90vw;
+  min-height: 500px;
+  display: grid;
+  grid-template-columns: 370px 1fr;
+  gap: 60px;
+  padding: 60px 80px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  align-items: center;
+}
+
+/* Poster de la película */
+.tarjeta-pelicula__poster {
+  flex: 0 0 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjeta-pelicula__poster img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+
+/* Columna de información */
+.tarjeta-pelicula__info {
+  flex: 1;
+  color: var(--color-texto-oscuro);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  justify-content: center;
+}
+
+/* Título */
+.pelicula-titulo {
+  font-family: var(--fuente-titulo);
+  font-size: 3rem;
+  margin: 0 0 18px 0;
+  font-weight: 700;
+  text-align: left;
+}
+
+/* Campos de texto */
+.pelicula-campo {
+  margin: 0;
+  font-family: var(--fuente-descripcion);
+  font-size: 1.35rem;
+  line-height: 1.7;
+}
+
+.pelicula-label {
+  font-family: var(--fuente-detalles);
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-decoration: underline;
+  margin-right: 8px;
+}
+
+.pelicula-valor {
+  font-family: var(--fuente-descripcion);
+}
+
+/* Usuario inferior izquierda */
+.pelicula-usuario {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--fuente-detalles);
+  font-size: 1.25rem;
+}
+
+.pelicula-usuario__icono {
+  font-size: 28px;
+}
+
+/* Usuario ficha */
+.pelicula-usuario.ficha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 18px;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+
+.pelicula-usuario__foto {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .tarjeta-pelicula {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    gap: 30px;
+    min-height: 0;
+  }
+  .tarjeta-pelicula__poster {
+    width: 60%;
+    max-width: 300px;
+  }
+  .pelicula-titulo {
+    text-align: center;
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .tarjeta-pelicula {
+    padding: 20px 8px;
+    gap: 16px;
+  }
+  .tarjeta-pelicula__poster {
+    width: 90%;
+    max-width: 220px;
+  }
+  .pelicula-titulo {
+    font-size: 1.3rem;
+  }
+  .pelicula-campo, .pelicula-label {
+    font-size: 1rem;
+  }
+}

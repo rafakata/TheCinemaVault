@@ -14,14 +14,18 @@
       <section class="area-tarjetas">
         <% peliculas.slice(0, 5).forEach(pelicula => { %>
           <div class="tarjeta-pelicula">
-            <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+            <a href="/pelicula/<%= pelicula.id %>">
+              <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+            </a>
           </div>
         <% }) %>
       </section>
       <section class="area-tarjetas">
         <% peliculas.slice(5, 10).forEach(pelicula => { %>
           <div class="tarjeta-pelicula">
-            <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+            <a href="/pelicula/<%= pelicula.id %>">
+              <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
+            </a>
           </div>
         <% }) %>
       </section>

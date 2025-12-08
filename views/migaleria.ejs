@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Mi galería | THE CINEMA VAULT</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <%- include("partials/main-menu") %>
+    <main class="area-principal">
+      <h1 class="titulo-principal">Mi galería personal</h1>
+      <p class="eslogan-principal">
+        <span>Estas son tus películas guardadas</span>
+      </p>
+      <section class="area-tarjetas">
+        <% misPeliculas.forEach(obj => { %>
+          <div class="tarjeta-pelicula">
+            <a href="/pelicula/<%= obj.pelicula.id %>">
+              <img src="<%= obj.pelicula.imagen %>" alt="" class="poster-pelicula" />
+            </a>
+            <div class="pelicula-campo">
+              <span class="pelicula-label">Estado:</span>
+              <span class="pelicula-valor"><%= obj.copia.status %></span>
+            </div>
+            <div class="pelicula-campo">
+              <span class="pelicula-label">Soporte:</span>
+              <span class="pelicula-valor"><%= obj.copia.format %></span>
+            </div>
+          </div>
+        <% }) %>
+      </section>
+    </main>
+    <%- include("partials/footer") %>
+  </body>
+</html>
