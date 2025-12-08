@@ -1,4 +1,3 @@
-// rafakata/thecinemavault/TheCinemaVault-7603624df0719459adfa47243cd0592fc195d1e4/public/javascripts/app.js
 
 document.addEventListener('DOMContentLoaded', function() {
     // Login: envía datos y gestiona respuesta
