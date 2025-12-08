@@ -112,16 +112,21 @@ header {
   pointer-events: none;
 }
 
-.icono-usuario {
-  font-size: 32px;
-  color: var(--color-secundario);
+.icono-usuario,
+.foto-usuario-header {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
   margin-left: 8px;
   transition: transform 0.2s, filter 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
 }
 
-.icono-usuario:hover {
-  transform: scale(1.15);
-  filter: brightness(1.2);
+.icono-usuario:hover,
+.foto-usuario-header:hover {
+  transform: scale(1.13);
+  filter: brightness(1.15) contrast(1.1);
 }
 
 .area-principal {

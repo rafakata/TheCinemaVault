@@ -9,7 +9,7 @@
     <main class="area-principal">
       <h1 class="titulo-principal">Mi galería personal</h1>
       <p class="eslogan-principal">
-        <span>Estas son tus películas guardadas</span>
+        <span>Estas son tus películas guardadas, <%= user.username %></span>
       </p>
       <section class="area-tarjetas">
         <% misPeliculas.forEach(obj => { %>
