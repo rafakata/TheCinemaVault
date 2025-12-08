@@ -4,13 +4,7 @@ var fs = require('fs');
 var path = require('path');
 var session = require('express-session');
 
-// Logout
-router.post('/logout', function(req, res, next) {
-  req.session.destroy(function(err) {
-    res.json({ success: true });
-  });
-});
-
+// Página principal: muestra todas las películas
 router.get('/', function(req, res, next) {
   const dataPath = path.join(__dirname, '../data/peliculas.json');
   let peliculas = [];
@@ -26,56 +20,17 @@ router.get('/', function(req, res, next) {
   res.render('index', { peliculas, user });
 });
 
-router.get('/login', function(req, res, next) {
-  res.render('login');
-});
-
-// Login POST
-router.post('/login', function(req, res, next) {
-  const usersPath = path.join(__dirname, '../data/users.json');
-  let users = [];
-  try {
-    users = JSON.parse(fs.readFileSync(usersPath, 'utf8'));
-  } catch (e) {
-    return res.status(500).json({ success: false, message: 'Error interno de usuarios.' });
-  }
-  const { usuario, password } = req.body;
-  const user = users.find(u => u.username === usuario);
-  if (!user) {
-    return res.status(400).json({ success: false, message: 'Este usuario no existe, por favor, regístrese.' });
-  }
-  if (user.password !== password) {
-    return res.status(401).json({ success: false, message: 'La contraseña o el usuario están equivocados.' });
-  }
-  // Login correcto
-  req.session.user = user;
-  return res.json({ success: true });
-});
+// Página de contacto
 router.get('/contacto', function(req, res, next) {
-  res.render('contacto');
+  res.render('contacto', { user: req.session.user });
 });
 
-// Enlaces entre páginas
+// Redirección de soporte a contacto
 router.get('/soporte', function(req, res, next) {
   res.redirect('/contacto');
 });
-router.get('/galeria', (req, res) => {
-  if (!req.session.user) {
-    return res.redirect('/login');
-  }
-  const peliculas = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/peliculas.json')));
-  const users = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/users.json')));
-  const user = users.find(u => u.username === req.session.user.username);
-  if (!user) return res.redirect('/login');
-  // Relacionar cada copia con su película
-  const misPeliculas = user.copies
-    .map(copia => {
-      const pelicula = peliculas.find(p => p.id === copia.id_movie);
-      return pelicula ? { pelicula, copia } : null;
-    })
-    .filter(obj => obj);
-  res.render('migaleria', { misPeliculas, user });
-});
+
+// Página de detalle de película
 router.get('/pelicula/:id', (req, res) => {
   const peliculas = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/peliculas.json')));
   const users = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/users.json')));

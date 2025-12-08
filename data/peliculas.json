@@ -10,7 +10,7 @@
   {
     "id": 2,
     "titulo": "Los 4 Fantásticos",
-    "imagen": "https://pics.filmaffinity.com/Los_4_Fantaasticos_Primeros_pasos-284761648-large.jpg",
+    "imagen": "https://static.posters.cz/image/1300/276452.jpg",
     "descripcion": "Cuatro astronautas obtienen superpoderes tras un accidente espacial y deben salvar el mundo.",
     "categorias": ["Acción", "Ciencia Ficción", "Familia"],
     "director": "Tim Story"
@@ -82,7 +82,7 @@
   {
     "id": 11,
     "titulo": "Indiana Jones y el Templo Maldito",
-    "imagen": "https://pics.filmaffinity.com/Indiana_Jones_y_el_templo_maldito-936064686-large.jpg",
+    "imagen": "https://www.originalfilmart.com/cdn/shop/products/indiana_jones_and_the_temple_of_doom_belgian_1984_original_film_art_1600x.jpg?v=1568204474",
     "descripcion": "El arqueólogo Indiana Jones se embarca en una peligrosa aventura en la India.",
     "categorias": ["Aventura", "Acción", "Suspense"],
     "director": "Steven Spielberg"
@@ -114,7 +114,7 @@
   {
     "id": 15,
     "titulo": "Piratas del Caribe: La Maldición de la Perla Negra",
-    "imagen": "https://pics.filmaffinity.com/Piratas_del_Caribe_La_maldiciaon_de_la_Perla_Negra-627724446-large.jpg",
+    "imagen": "https://pics.filmaffinity.com/pirates_of_the_caribbean_the_curse_of_the_black_pearl-865793257-large.jpg",
     "descripcion": "El capitán Jack Sparrow busca recuperar su barco y enfrentarse a piratas malditos.",
     "categorias": ["Aventura", "Acción", "Fantástico"],
     "director": "Gore Verbinski"
