@@ -158,11 +158,18 @@ header {
 }
 
 .area-tarjetas {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
   gap: 40px;
+  justify-items: center;
   justify-content: center;
+  align-content: start;
   margin-top: 24px;
   margin-bottom: 24px;
+  width: 100%;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .tarjeta-pelicula {

@@ -12,16 +12,7 @@
         <span>Estas son las últimas películas añadidas por nuestros usuarios</span>
       </p>
       <section class="area-tarjetas">
-        <% peliculas.slice(0, 5).forEach(pelicula => { %>
-          <div class="tarjeta-pelicula">
-            <a href="/pelicula/<%= pelicula.id %>">
-              <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />
-            </a>
-          </div>
-        <% }) %>
-      </section>
-      <section class="area-tarjetas">
-        <% peliculas.slice(5, 10).forEach(pelicula => { %>
+        <% peliculas.forEach(pelicula => { %>
           <div class="tarjeta-pelicula">
             <a href="/pelicula/<%= pelicula.id %>">
               <img src="<%= pelicula.imagen %>" alt="" class="poster-pelicula" />

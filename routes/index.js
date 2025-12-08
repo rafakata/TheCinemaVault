@@ -77,26 +77,33 @@ router.get('/galeria', (req, res) => {
   res.render('migaleria', { misPeliculas, user });
 });
 router.get('/pelicula/:id', (req, res) => {
-  if (!req.session.user) {
-    return res.redirect('/login');
-  }
   const peliculas = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/peliculas.json')));
   const users = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/users.json')));
   const pelicula = peliculas.find(p => p.id === Number(req.params.id));
-  if (!pelicula) {
-    return res.status(404).send('Película no encontrada');
-  }
-  // Buscar el propietario real de la película
-  let propietario = null;
+  if (!pelicula) return res.status(404).send('Película no encontrada');
+
   let copia = null;
-  for (const user of users) {
-    const found = user.copies.find(c => c.id_movie === pelicula.id);
-    if (found) {
-      propietario = user;
-      copia = found;
-      break;
+  let propietario = null;
+
+  // Busca la copia en el usuario loggeado
+  if (req.session.user) {
+    const user = users.find(u => u.username === req.session.user.username);
+    copia = user.copies.find(c => c.id_movie === pelicula.id);
+    propietario = user;
+  }
+
+  // Si no tiene copia, busca en otros usuarios
+  if (!copia) {
+    for (const user of users) {
+      const found = user.copies.find(c => c.id_movie === pelicula.id);
+      if (found) {
+        copia = found;
+        propietario = user;
+        break;
+      }
     }
   }
+
   res.render('pelicula', { pelicula, propietario, copia, user: req.session.user });
 });
 

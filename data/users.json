@@ -9,7 +9,12 @@
             { "id_movie": 2, "status": "fine", "format": "Blu-Ray" },
             { "id_movie": 3, "status": "fine", "format": "Digital" },
             { "id_movie": 4, "status": "fine", "format": "Blu-Ray" },
-            { "id_movie": 5, "status": "damaged", "format": "VHS" }
+            { "id_movie": 5, "status": "damaged", "format": "VHS" },
+            { "id_movie": 12, "status": "fine", "format": "Blu-Ray" },
+            { "id_movie": 14, "status": "fine", "format": "DVD" },
+            { "id_movie": 17, "status": "lost", "format": "VHS" },
+            { "id_movie": 19, "status": "fine", "format": "Digital" },
+            { "id_movie": 20, "status": "fine", "format": "Blu-Ray" }
         ]
     },
     {
@@ -22,7 +27,13 @@
             { "id_movie": 7, "status": "fine", "format": "DVD" },
             { "id_movie": 8, "status": "lost", "format": "VHS" },
             { "id_movie": 9, "status": "fine", "format": "Blu-Ray" },
-            { "id_movie": 10, "status": "fine", "format": "DVD" }
+            { "id_movie": 10, "status": "fine", "format": "DVD" },
+            { "id_movie": 11, "status": "fine", "format": "Blu-Ray" },
+            { "id_movie": 13, "status": "damaged", "format": "VHS" },
+            { "id_movie": 14, "status": "fine", "format": "VHS" },
+            { "id_movie": 15, "status": "fine", "format": "Digital" },
+            { "id_movie": 16, "status": "fine", "format": "Blu-Ray" },
+            { "id_movie": 18, "status": "fine", "format": "DVD" }
         ]
     }
 ]

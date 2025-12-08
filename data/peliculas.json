@@ -78,5 +78,85 @@
     "descripcion": "Luke Skywalker se une a la rebelión para derrotar al Imperio Galáctico.",
     "categorias": ["Ciencia Ficción", "Aventura", "Acción"],
     "director": "George Lucas"
+  },
+  {
+    "id": 11,
+    "titulo": "Indiana Jones y el Templo Maldito",
+    "imagen": "https://pics.filmaffinity.com/Indiana_Jones_y_el_templo_maldito-936064686-large.jpg",
+    "descripcion": "El arqueólogo Indiana Jones se embarca en una peligrosa aventura en la India.",
+    "categorias": ["Aventura", "Acción", "Suspense"],
+    "director": "Steven Spielberg"
+  },
+  {
+    "id": 12,
+    "titulo": "Avatar",
+    "imagen": "https://i.ebayimg.com/images/g/-dsAAOSwXS5ir7bq/s-l1200.jpg",
+    "descripcion": "Un ex-marine se adentra en el mundo de Pandora y lucha por su supervivencia.",
+    "categorias": ["Ciencia Ficción", "Aventura", "Acción"],
+    "director": "James Cameron"
+  },
+  {
+    "id": 13,
+    "titulo": "Harry Potter y la Piedra Filosofal",
+    "imagen": "https://pics.filmaffinity.com/Harry_Potter_y_la_piedra_filosofal-154820574-large.jpg",
+    "descripcion": "Un niño descubre que es mago y comienza su aventura en Hogwarts.",
+    "categorias": ["Fantasía", "Aventura", "Familia"],
+    "director": "Chris Columbus"
+  },
+  {
+    "id": 14,
+    "titulo": "Spider-Man",
+    "imagen": "https://m.media-amazon.com/images/M/MV5BNmY2YmE3NzgtYTE3Ny00MGY0LTk0MmQtYTI5NTc0MDQ5ZmM4XkEyXkFqcGc@._V1_.jpg",
+    "descripcion": "Peter Parker obtiene poderes arácnidos y lucha contra el crimen en Nueva York.",
+    "categorias": ["Acción", "Aventura", "Cómic"],
+    "director": "Sam Raimi"
+  },
+  {
+    "id": 15,
+    "titulo": "Piratas del Caribe: La Maldición de la Perla Negra",
+    "imagen": "https://pics.filmaffinity.com/Piratas_del_Caribe_La_maldiciaon_de_la_Perla_Negra-627724446-large.jpg",
+    "descripcion": "El capitán Jack Sparrow busca recuperar su barco y enfrentarse a piratas malditos.",
+    "categorias": ["Aventura", "Acción", "Fantástico"],
+    "director": "Gore Verbinski"
+  },
+  {
+    "id": 16,
+    "titulo": "El Rey León",
+    "imagen": "https://m.media-amazon.com/images/I/41gzNNs4ZNL._AC_UF894,1000_QL80_.jpg",
+    "descripcion": "La historia de Simba, un león que debe reclamar su lugar como rey.",
+    "categorias": ["Animación", "Aventura", "Drama"],
+    "director": "Roger Allers, Rob Minkoff"
+  },
+  {
+    "id": 17,
+    "titulo": "Forrest Gump",
+    "imagen": "https://storage.googleapis.com/pod_public/1300/266241.jpg",
+    "descripcion": "La vida de Forrest Gump, un hombre con un gran corazón y una vida extraordinaria.",
+    "categorias": ["Drama", "Romance", "Comedia"],
+    "director": "Robert Zemeckis"
+  },
+  {
+    "id": 18,
+    "titulo": "Regreso al Futuro",
+    "imagen": "https://static.posters.cz/image/750/2795.jpg",
+    "descripcion": "Marty McFly viaja al pasado y debe asegurarse de que sus padres se conozcan.",
+    "categorias": ["Ciencia Ficción", "Aventura", "Comedia"],
+    "director": "Robert Zemeckis"
+  },
+  {
+    "id": 19,
+    "titulo": "La La Land",
+    "imagen": "https://m.media-amazon.com/images/I/81pck0VNp7L.jpg",
+    "descripcion": "Un músico y una actriz luchan por sus sueños en Los Ángeles.",
+    "categorias": ["Drama", "Romance", "Musical"],
+    "director": "Damien Chazelle"
+  },
+  {
+    "id": 20,
+    "titulo": "Gladiator",
+    "imagen": "https://storage.googleapis.com/pod_public/1300/266246.jpg",
+    "descripcion": "Un general romano busca venganza tras ser traicionado por el emperador.",
+    "categorias": ["Acción", "Drama", "Histórica"],
+    "director": "Ridley Scott"
   }
 ]
